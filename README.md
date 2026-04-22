@@ -8,8 +8,8 @@ A full-stack web application built with **Next.js**, integrating authentication,
 
 ## 🌐 Live Demo
 
-👉 **Live Website:** https://your-app.vercel.app
-👉 **GitHub Repo:** https://github.com/your-username/your-repo
+👉 **Live Website:** [https://your-app.vercel.app](https://next-flow-ten-tau.vercel.app/)
+👉 **GitHub Repo:** https://github.com/madanmohan333/NextFlow
 
 ---
 
